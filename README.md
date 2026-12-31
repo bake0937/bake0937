@@ -1,6 +1,6 @@
 ### okabeeeat
 
-札幌在住の Web エンジニアです。Ruby on Rails・GraphQL・React で B2B SaaS を開発しながら、アプリケーションのセキュリティ（脆弱性への対応・認可・CI での検査）を担当しています。
+札幌在住の Web エンジニアです。Ruby on Rails・GraphQL・React で B2B SaaS を開発しています。脆弱性への対応など、セキュリティまわりの改修もしています。
 
 - 仕事のコードは非公開のリポジトリにあります。ここにある公開リポジトリは、学習と個人開発のものです
 - 使っている技術: Ruby on Rails / GraphQL / React / React Native / TypeScript / PostgreSQL / AWS / GitHub Actions
