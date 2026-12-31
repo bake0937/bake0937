@@ -1,42 +1,18 @@
-### Hi there 👋
-[ ![bake0937](https://komarev.com/ghpvc/?username=bake0937)
-](https://github.com/bake0937/bake0937/)
-[![](https://img.shields.io/github/followers/bake0937?label=follow&logo=github&style=flat)
-](https://github.com/bake0937?tab=followers)
-[![](https://img.shields.io/twitter/follow/okabeeeat?label=Twitter&logo=twitter&style=flat)
-](http://twitter.com/okabeeeat)
-[![](https://qiita-badge.apiapi.app/s/bake0937/posts.svg)
-](http://qiita.com/bake0937)
-[![](https://qiita-badge.apiapi.app/s/bake0937/contributions.svg)
-](http://qiita.com/bake0937)
-[ ![bake0937 articles](https://zenn.badge.nikaera.com/s/bake0937/articles?style=plastic)
-](https://zenn.dev/bake0937/articles)
+### okabeeeat
 
+札幌在住の Web エンジニアです。Ruby on Rails・GraphQL・React で B2B SaaS を開発しながら、アプリケーションのセキュリティ（脆弱性への対応・認可・CI での検査）を担当しています。
 
-<p align="left">
-  <a href="https://github.com/bake0937/">
-    <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bake0937&theme=onedark" />
-  </a>
-  <a href="https://github.com/bake0937/">
-    <img align="left" src="https://github-readme-stats.vercel.app/api?username=bake0937&theme=onedark&count_private=true&show_icons=true" />
-  </a>
-</p>
+- 仕事のコードは非公開のリポジトリにあります。ここにある公開リポジトリは、学習と個人開発のものです
+- 使っている技術: Ruby on Rails / GraphQL / React / React Native / TypeScript / PostgreSQL / AWS / GitHub Actions
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=bake0937&theme=onedark&column=7)](https://github.com/bake0937/github-profile-trophy)
+#### 登壇
 
+- [デフォルト運用の CodeRabbit 1年で何が変わったか](https://speakerdeck.com/bake0937/how-coderabbit-changed-our-code-review-in-1-year)（CodeRabbit User Group Sapporo #1、2026）
+- [CircleCI 有料プラン上申プロセスについて](https://speakerdeck.com/bake0937/what-i-did-to-introduce-circlecis-paid-plan)（CircleCI コミュニティミートアップ）
+- ほかのスライドは [Speaker Deck](https://speakerdeck.com/bake0937) にあります
 
+#### リンク
 
-<!--
-**bake0937/bake0937** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [LinkedIn](https://www.linkedin.com/in/kyoheiokabe/)
+- [Speaker Deck](https://speakerdeck.com/bake0937)
+- [X](https://x.com/okabeeeat)
